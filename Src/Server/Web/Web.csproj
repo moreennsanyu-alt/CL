@@ -13,6 +13,7 @@
   <!-- Resilience / Service discovery / OpenTelemetry -->
   <PackageReference Include="Microsoft.Extensions.Http.Resilience" />
   <PackageReference Include="Microsoft.Extensions.ServiceDiscovery" />
+  <PackageReference Include="Microsoft.Extensions.ApiDescription.Server" />
   <PackageReference Include="OpenTelemetry.Exporter.OpenTelemetryProtocol" />
   <PackageReference Include="OpenTelemetry.Extensions.Hosting" />
   <PackageReference Include="OpenTelemetry.Instrumentation.AspNetCore" />
