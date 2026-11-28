@@ -29,6 +29,7 @@
 
   <!-- Microsoft.Extensions -->
   <ItemGroup>
+    <PackageVersion Include="Microsoft.Extensions.ApiDescription.Server" Version="$(DotNetVersion)" />
     <PackageVersion Include="Microsoft.Extensions.Caching.Memory" Version="$(DotNetVersion)" />
     <PackageVersion Include="Microsoft.Extensions.Configuration" Version="$(DotNetVersion)" />
     <PackageVersion Include="Microsoft.Extensions.Configuration.Binder" Version="$(DotNetVersion)" />
