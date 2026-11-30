@@ -44,11 +44,14 @@ jobs:
           & 7z x "$packageName" -p"$env:ZIP_PWD" "-o$outputDir" -y
 
     
-      - name: Run Paket Update
-        id: paket
+      - name: Build Server
+        id: Server
         run: dotnet build src/Server/Web/Web.csproj
           
-      
+      - name: Build Client
+        id: Client
+        run: dotnet build src/Desktop/ClinicManager.Win/ClinicManager.Win.csproj
+          
       - name: Create Pull Request
         uses: peter-evans/create-pull-request@v7
         with:
