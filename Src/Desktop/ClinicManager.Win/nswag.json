@@ -3,7 +3,7 @@
   "defaultVariables": null,
   "documentGenerator": {
     "fromDocument": {
-      "url": "../../../Server/Web/Web.json"
+      "url": "../../Server/Web/Web.json"
     }
   },
   "codeGenerators": {
