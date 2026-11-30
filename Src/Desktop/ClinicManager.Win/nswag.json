@@ -1,0 +1,25 @@
+{
+  "runtime": "Net80",
+  "defaultVariables": null,
+  "documentGenerator": {
+    "fromDocument": {
+      "url": "../../../Server/Web/Web.json"
+    }
+  },
+  "codeGenerators": {
+    "openApiToCSharpClient": {
+      "className": "CMClient",
+      "namespace": "ClinicManager.Win.Net.Http",
+      "generateClientClasses": true,
+      "generateClientInterfaces": false,
+      "generateDtoTypes": true,
+      "injectHttpClient": true,
+      "disposeHttpClient": false,
+      "useBaseUrl": true,
+      "generateBaseUrlProperty": true,
+      "generateNullableReferenceTypes": true,
+      "jsonLibrary": "NewtonsoftJson",
+      "output": "Net/Http/CMClient.cs"
+    }
+  }
+}
