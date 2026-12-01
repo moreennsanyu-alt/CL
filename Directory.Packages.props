@@ -124,7 +124,7 @@
     <PackageVersion Include="ServiceStack.Server" Version="$(ServiceStackVersion)" />
     <PackageVersion Include="ServiceStack.Text" Version="$(ServiceStackVersion)" />
     <PackageVersion Include="ServiceStack.OrmLite.Sqlite.Data" Version="$(ServiceStackVersion)" />
-    <PackageVersion Include="ServiceStack.AspNetCore.OpenApi" Version="$(ServiceStackVersion)" />
+    <PackageVersion Include="ServiceStack.OpenApi.Microsoft" Version="$(ServiceStackVersion)" />
   </ItemGroup>
 
   <!-- WPF / MVVM -->
