@@ -5,7 +5,7 @@ using ServiceStack.Messaging;
 
 [assembly: HostingStartup(typeof(ClinicManagerApi.ConfigureMq))]
 
-namespace ClinicManagerApi;
+namespace ClinicManager;
 
 /**
     Register Services you want available via MQ in your AppHost, e.g:
