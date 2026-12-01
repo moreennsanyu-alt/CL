@@ -1,10 +1,10 @@
 using NUnit.Framework;
 using ServiceStack;
 using ServiceStack.Testing;
-using ClinicManagerApi.ServiceInterface;
-using ClinicManagerApi.ServiceModel;
+using ClinicManager.ServiceInterface;
+using ClinicManager.ServiceModel;
 
-namespace ClinicManagerApi.Tests;
+namespace ClinicManager.Tests;
 
 public class UnitTest
 {
