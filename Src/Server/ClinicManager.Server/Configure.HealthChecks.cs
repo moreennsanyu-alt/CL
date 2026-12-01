@@ -2,7 +2,7 @@ using Microsoft.Extensions.Diagnostics.HealthChecks;
 
 [assembly: HostingStartup(typeof(ClinicManagerApi.HealthChecks))]
 
-namespace ClinicManagerApi;
+namespace ClinicManager;
 
 public class HealthChecks : IHostingStartup
 {
