@@ -3,7 +3,7 @@ using ServiceStack;
 
 [assembly: HostingStartup(typeof(ClinicManagerApi.ConfigureOpenApi))]
 
-namespace ClinicManagerApi;
+namespace ClinicManager;
 
 public class ConfigureOpenApi : IHostingStartup
 {
