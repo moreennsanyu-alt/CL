@@ -121,8 +121,9 @@
     <PackageVersion Include="ServiceStack.OrmLite.Sqlite" Version="$(ServiceStackVersion)" />
     <PackageVersion Include="ServiceStack.Server" Version="$(ServiceStackVersion)" />
     <PackageVersion Include="ServiceStack.Text" Version="$(ServiceStackVersion)" />
-    <PackageVersion Include="NSwag.MSBuild" Version="14.6.3" />
-</ItemGroup>
+    <PackageVersion Include="ServiceStack.OrmLite.Sqlite.Data" Version="$(ServiceStackVersion)" />
+    <PackageVersion Include="ServiceStack.AspNetCore.OpenApi" Version="$(ServiceStackVersion)" />
+  </ItemGroup>
 
   <!-- WPF / MVVM -->
   <ItemGroup>
