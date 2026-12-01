@@ -2,7 +2,7 @@ using ServiceStack;
 
 [assembly: HostingStartup(typeof(ClinicManagerApi.ConfigureAutoQuery))]
 
-namespace ClinicManagerApi;
+namespace ClinicManager;
 
 public class ConfigureAutoQuery : IHostingStartup
 {
