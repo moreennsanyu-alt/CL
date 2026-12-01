@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net11.0</TargetFramework>
+    <DebugType>portable</DebugType>
+    <OutputType>Library</OutputType>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\ClinicManagerApi.ServiceInterface\ClinicManagerApi.ServiceInterface.csproj" />
+    <ProjectReference Include="..\ClinicManagerApi.ServiceModel\ClinicManagerApi.ServiceModel.csproj" />
+
+    <PackageReference Include="NUnit" />
+    <PackageReference Include="NUnit3TestAdapter"  />
+    <PackageReference Include="Microsoft.NET.Test.Sdk"  />
+    <PackageReference Include="ServiceStack"  />
+    <PackageReference Include="ServiceStack.Kestrel"  />
+  </ItemGroup>
+
+</Project>
