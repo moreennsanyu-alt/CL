@@ -5,7 +5,7 @@ using ServiceStack.OrmLite;
 
 [assembly: HostingStartup(typeof(ClinicManagerApi.ConfigureApiKeys))]
 
-namespace ClinicManagerApi;
+namespace ClinicManager;
 
 public class ConfigureApiKeys : IHostingStartup
 {
