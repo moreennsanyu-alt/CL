@@ -8,8 +8,8 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\Server\ClinicManager.ServiceInterface\ClinicManager.ServiceInterface.csproj" />
-    <ProjectReference Include="..\Server\ClinicManager.ServiceModel\ClinicManager.ServiceModel.csproj" />
+    <ProjectReference Include="..\..\Server\ClinicManager.ServiceInterface\ClinicManager.ServiceInterface.csproj" />
+    <ProjectReference Include="..\..\Server\ClinicManager.ServiceModel\ClinicManager.ServiceModel.csproj" />
 
     <PackageReference Include="NUnit" />
     <PackageReference Include="NUnit3TestAdapter"  />
