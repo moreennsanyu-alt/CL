@@ -1,6 +1,6 @@
 [assembly: HostingStartup(typeof(ClinicManagerApi.AppHost))]
 
-namespace ClinicManagerApi;
+namespace ClinicManager;
 
 public class AppHost() : AppHostBase("ClinicManagerApi"), IHostingStartup
 {
