@@ -1,7 +1,7 @@
 using ServiceStack.Jobs;
 using ServiceStack.Web;
 
-[assembly: HostingStartup(typeof(ClinicManagerApi.ConfigureRequestLogs))]
+[assembly: HostingStartup(typeof(ClinicManager.ConfigureRequestLogs))]
 
 namespace ClinicManager;
 
