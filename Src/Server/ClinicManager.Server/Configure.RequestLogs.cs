@@ -3,7 +3,7 @@ using ServiceStack.Web;
 
 [assembly: HostingStartup(typeof(ClinicManagerApi.ConfigureRequestLogs))]
 
-namespace ClinicManagerApi;
+namespace ClinicManager;
 
 public class ConfigureRequestLogs : IHostingStartup
 {
