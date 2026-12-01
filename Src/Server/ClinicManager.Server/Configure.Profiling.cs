@@ -2,7 +2,7 @@ using ServiceStack;
 
 [assembly: HostingStartup(typeof(ClinicManagerApi.ConfigureProfiling))]
 
-namespace ClinicManagerApi;
+namespace ClinicManager;
 
 public class ConfigureProfiling : IHostingStartup
 {
