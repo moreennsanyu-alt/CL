@@ -85,8 +85,6 @@
     <PackageReference Include="Humanizer.Core" />
     <PackageReference Include="Utf8StringInterpolation" />
     <PackageReference Include="Newtonsoft.Json" />
-    <!-- Build-time OpenAPI client generation; version is overridden here to keep the tool private to this project. -->
-    <PackageReference Include="NSwag.MSBuild" PrivateAssets="all" />
   </ItemGroup>
 
   <ItemGroup>
