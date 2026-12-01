@@ -3,7 +3,7 @@ using Microsoft.Extensions.DependencyInjection;
 using ServiceStack;
 using ServiceStack.Messaging;
 
-[assembly: HostingStartup(typeof(ClinicManagerApi.ConfigureMq))]
+[assembly: HostingStartup(typeof(ClinicManager.ConfigureMq))]
 
 namespace ClinicManager;
 
