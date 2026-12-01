@@ -1,7 +1,7 @@
 using ServiceStack;
-using ClinicManagerApi.ServiceModel;
+using ClinicManager.ServiceModel;
 
-namespace ClinicManagerApi.ServiceInterface;
+namespace ClinicManager.ServiceInterface;
 
 public class MyServices : Service
 {
