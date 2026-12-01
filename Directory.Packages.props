@@ -48,7 +48,6 @@
     <PackageVersion Include="Microsoft.Extensions.Options.DataAnnotations" Version="$(DotNetVersion)" />
     <PackageVersion Include="Microsoft.Extensions.Primitives" Version="$(DotNetVersion)" />
     <PackageVersion Include="Microsoft.Extensions.Resilience" Version="$(DotNetVersion)" />
-    <PackageVersion Include="Microsoft.Extensions.ApiDescription.Server" Version="$(DotNetVersion)" />
     <PackageVersion Include="Microsoft.Extensions.Configuration.CommandLine" Version="$(DotNetVersion)" />
     <PackageVersion Include="Microsoft.Extensions.Configuration.EnvironmentVariables" Version="$(DotNetVersion)" />
     <PackageVersion Include="Microsoft.Extensions.Configuration.FileExtensions" Version="$(DotNetVersion)" />
