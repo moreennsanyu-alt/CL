@@ -1,6 +1,6 @@
 using ServiceStack;
 
-namespace ClinicManagerApi.ServiceModel;
+namespace ClinicManager.ServiceModel;
 
 [Route("/hello/{Name}")]
 public class Hello : IGet, IReturn<HelloResponse>
