@@ -3,7 +3,7 @@ using ServiceStack;
 using ServiceStack.Data;
 using ServiceStack.OrmLite;
 
-[assembly: HostingStartup(typeof(ClinicManagerApi.ConfigureDbMigrations))]
+[assembly: HostingStartup(typeof(ClinicManager.ConfigureDbMigrations))]
 
 namespace ClinicManager;
 
