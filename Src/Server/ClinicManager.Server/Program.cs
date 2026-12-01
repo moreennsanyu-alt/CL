@@ -1,4 +1,4 @@
-using ClinicManagerApi.ServiceInterface;
+using ClinicManager.ServiceInterface;
 
 var builder = WebApplication.CreateBuilder(args);
 var services = builder.Services;
