@@ -1,8 +1,8 @@
-[assembly: HostingStartup(typeof(ClinicManagerApi.AppHost))]
+[assembly: HostingStartup(typeof(ClinicManager.AppHost))]
 
 namespace ClinicManager;
 
-public class AppHost() : AppHostBase("ClinicManagerApi"), IHostingStartup
+public class AppHost() : AppHostBase("ClinicManager"), IHostingStartup
 {
     public void Configure(IWebHostBuilder builder) => builder
         .ConfigureServices(services => {
