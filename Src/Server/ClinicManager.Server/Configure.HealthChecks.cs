@@ -1,6 +1,6 @@
 using Microsoft.Extensions.Diagnostics.HealthChecks;
 
-[assembly: HostingStartup(typeof(ClinicManagerApi.HealthChecks))]
+[assembly: HostingStartup(typeof(ClinicManager.HealthChecks))]
 
 namespace ClinicManager;
 
