@@ -1,6 +1,6 @@
 using ServiceStack;
 
-[assembly: HostingStartup(typeof(ClinicManagerApi.ConfigureServerEvents))]
+[assembly: HostingStartup(typeof(ClinicManager.ConfigureServerEvents))]
 
 namespace ClinicManager;
 
