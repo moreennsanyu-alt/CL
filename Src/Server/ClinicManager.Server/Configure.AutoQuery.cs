@@ -1,6 +1,6 @@
 using ServiceStack;
 
-[assembly: HostingStartup(typeof(ClinicManagerApi.ConfigureAutoQuery))]
+[assembly: HostingStartup(typeof(ClinicManager.ConfigureAutoQuery))]
 
 namespace ClinicManager;
 
