@@ -1,7 +1,7 @@
 using Scalar.AspNetCore;
 using ServiceStack;
 
-[assembly: HostingStartup(typeof(ClinicManagerApi.ConfigureOpenApi))]
+[assembly: HostingStartup(typeof(ClinicManager.ConfigureOpenApi))]
 
 namespace ClinicManager;
 
