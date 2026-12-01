@@ -5,7 +5,7 @@ using ServiceStack.OrmLite;
 
 [assembly: HostingStartup(typeof(ClinicManagerApi.ConfigureDbMigrations))]
 
-namespace ClinicManagerApi;
+namespace ClinicManager;
 
 // Code-First DB Migrations: https://docs.servicestack.net/ormlite/db-migrations
 public class ConfigureDbMigrations : IHostingStartup
