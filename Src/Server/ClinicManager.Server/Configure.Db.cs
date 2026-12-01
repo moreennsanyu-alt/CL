@@ -5,7 +5,7 @@ using ServiceStack.Data;
 using ServiceStack.DataAnnotations;
 using ServiceStack.OrmLite;
 
-[assembly: HostingStartup(typeof(ClinicManagerApi.ConfigureDb))]
+[assembly: HostingStartup(typeof(ClinicManager.ConfigureDb))]
 
 namespace ClinicManager;
 
