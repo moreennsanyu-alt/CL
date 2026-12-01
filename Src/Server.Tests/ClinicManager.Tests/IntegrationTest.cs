@@ -1,10 +1,10 @@
 using Funq;
 using ServiceStack;
 using NUnit.Framework;
-using ClinicManagerApi.ServiceInterface;
-using ClinicManagerApi.ServiceModel;
+using ClinicManager.ServiceInterface;
+using ClinicManager.ServiceModel;
 
-namespace ClinicManagerApi.Tests;
+namespace ClinicManager.Tests;
 
 public class IntegrationTest
 {
