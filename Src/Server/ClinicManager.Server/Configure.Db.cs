@@ -7,7 +7,7 @@ using ServiceStack.OrmLite;
 
 [assembly: HostingStartup(typeof(ClinicManagerApi.ConfigureDb))]
 
-namespace ClinicManagerApi;
+namespace ClinicManager;
 
 public class ConfigureDb : IHostingStartup
 {
