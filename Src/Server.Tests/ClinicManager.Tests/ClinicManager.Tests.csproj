@@ -2,8 +2,9 @@
 
   <PropertyGroup>
     <TargetFramework>net11.0</TargetFramework>
-    <DebugType>portable</DebugType>
-    <OutputType>Library</OutputType>
+    <OutputType>Exe</OutputType>
+    <EnableNUnitRunner>true</EnableNUnitRunner>
+    <TestingPlatformDotnetTestSupport>true</TestingPlatformDotnetTestSupport>
   </PropertyGroup>
 
   <ItemGroup>
