@@ -1,6 +1,6 @@
 using ServiceStack;
 
-[assembly: HostingStartup(typeof(ClinicManagerApi.ConfigureProfiling))]
+[assembly: HostingStartup(typeof(ClinicManager.ConfigureProfiling))]
 
 namespace ClinicManager;
 
