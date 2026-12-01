@@ -2,7 +2,7 @@ using ServiceStack;
 
 [assembly: HostingStartup(typeof(ClinicManagerApi.ConfigureServerEvents))]
 
-namespace ClinicManagerApi;
+namespace ClinicManager;
 
 public class ConfigureServerEvents : IHostingStartup
 {
