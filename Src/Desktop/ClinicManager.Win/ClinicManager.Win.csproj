@@ -127,14 +127,4 @@
     <PackageReference Include="MailKit" />
     <PackageReference Include="MimeKit" />
   </ItemGroup>
-
-  <!-- The generated source is included in the same build that creates it. -->
-  <ItemGroup>
-    <Compile Remove="Net/Http/CMClient.cs" />
-    <Compile Include="Net/Http/CMClient.cs" />
-  </ItemGroup>
-
-  <Target Name="GenerateCMClient" BeforeTargets="CoreCompile" Condition="'$(DesignTimeBuild)' != 'true'">
-    <Exec Command="$(NSwagExe_Net80) run nswag.json" WorkingDirectory="$(MSBuildProjectDirectory)" />
-  </Target>
 </Project>
