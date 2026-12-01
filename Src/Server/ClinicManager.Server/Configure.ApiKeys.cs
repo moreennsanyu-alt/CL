@@ -3,7 +3,7 @@ using ServiceStack.Auth;
 using ServiceStack.Data;
 using ServiceStack.OrmLite;
 
-[assembly: HostingStartup(typeof(ClinicManagerApi.ConfigureApiKeys))]
+[assembly: HostingStartup(typeof(ClinicManager.ConfigureApiKeys))]
 
 namespace ClinicManager;
 
