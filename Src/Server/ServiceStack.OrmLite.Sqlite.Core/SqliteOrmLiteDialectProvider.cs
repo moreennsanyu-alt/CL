@@ -11,7 +11,7 @@ public class CMSqliteOrmLiteDialectProvider : SqliteOrmLiteDialectProviderBase
 
     public static CMSqliteOrmLiteDialectProvider Instance = new();
 
-    public SqliteOrmLiteDialectProvider()
+    public CMSqliteOrmLiteDialectProvider()
     {
         base.RegisterConverter<DateTime>(new SqliteDataDateTimeConverter());
         base.RegisterConverter<Guid>(new SqliteDataGuidConverter());
