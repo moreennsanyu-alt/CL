@@ -17,6 +17,17 @@ public class IntegrationTest
 
         public override void Configure(Container container)
         {
+            // Use the same provider as production, but a test DB
+            services.AddSingleton<IDbConnectionFactory>(new OrmLiteConnectionFactory(
+                context.Configuration.GetConnectionString("DefaultConnection")
+                ?? "DataSource=ClinicManager.db;Cache=Shared;Password=Password12!",
+                SqliteOrmLiteDialectProvider.Instance));
+
+            // Create tables fresh for the test run
+            //using var db = container.Resolve<IDbConnectionFactory>().Open();
+            //db.DropAndCreateTable<Patient>();   // replace with your models
+            //db.DropAndCreateTable<Appointment>();
+   
         }
     }
 
@@ -28,8 +39,11 @@ public class IntegrationTest
     }
 
     [OneTimeTearDown]
-    public void OneTimeTearDown() => appHost.Dispose();
-
+    public void OneTimeTearDown()
+    {
+        appHost.Dispose();
+        File.Delete("ClinicManager.db");
+    }
     public IServiceClient CreateClient() => new JsonServiceClient(BaseUri);
 
     [Test]
