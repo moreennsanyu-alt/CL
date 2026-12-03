@@ -10,6 +10,8 @@
   <ItemGroup>
     <ProjectReference Include="..\..\Server\ClinicManager.ServiceInterface\ClinicManager.ServiceInterface.csproj" />
     <ProjectReference Include="..\..\Server\ClinicManager.ServiceModel\ClinicManager.ServiceModel.csproj" />
+    <ProjectReference Include="..\..\Server\ServiceStack.OrmLite.Sqlite.Data.Core\ServiceStack.OrmLite.Sqlite.Data.Core.csproj" />
+   
 
     <PackageReference Include="NUnit" />
     <PackageReference Include="NUnit3TestAdapter"  />
