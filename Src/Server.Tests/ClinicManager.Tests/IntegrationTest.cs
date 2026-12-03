@@ -24,8 +24,7 @@ public class IntegrationTest
         {
             // Use the same provider as production, but a test DB
             container.Register<IDbConnectionFactory>(new OrmLiteConnectionFactory(
-                context.Configuration.GetConnectionString("DefaultConnection")
-                ?? "DataSource=ClinicManager.db;Cache=Shared;Password=Password12!",
+                "DataSource=ClinicManager.db;Cache=Shared;Password=Password12!",
                 CMSqliteOrmLiteDialectProvider.Instance));
 
             // Create tables fresh for the test run
