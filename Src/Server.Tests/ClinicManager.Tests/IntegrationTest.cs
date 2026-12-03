@@ -18,7 +18,7 @@ public class IntegrationTest
         public override void Configure(Container container)
         {
             // Use the same provider as production, but a test DB
-            services.AddSingleton<IDbConnectionFactory>(new OrmLiteConnectionFactory(
+            container.Register<IDbConnectionFactory>(new OrmLiteConnectionFactory(
                 context.Configuration.GetConnectionString("DefaultConnection")
                 ?? "DataSource=ClinicManager.db;Cache=Shared;Password=Password12!",
                 SqliteOrmLiteDialectProvider.Instance));
