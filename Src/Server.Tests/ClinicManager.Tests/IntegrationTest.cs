@@ -3,8 +3,6 @@ using ServiceStack;
 using NUnit.Framework;
 using ClinicManager.ServiceInterface;
 using ClinicManager.ServiceModel;
-using Microsoft.Extensions.Configuration;
-using Microsoft.Extensions.DependencyInjection;
 using ServiceStack;
 using ServiceStack.Data;
 using ServiceStack.DataAnnotations;
