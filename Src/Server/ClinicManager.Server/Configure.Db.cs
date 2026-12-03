@@ -17,7 +17,7 @@ public class ConfigureDb : IHostingStartup
             services.AddSingleton<IDbConnectionFactory>(new OrmLiteConnectionFactory(
                 context.Configuration.GetConnectionString("DefaultConnection")
                 ?? "DataSource=ClinicManager.db;Cache=Shared;Password=Password12!",
-                SqliteOrmLiteDialectProvider.Instance));
+                CMSqliteOrmLiteDialectProvider.Instance));
         })
         .ConfigureAppHost(appHost => {
             // Enable built-in Database Admin UI at /admin-ui/database
