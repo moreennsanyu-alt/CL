@@ -20,7 +20,7 @@
   </Folder>
   
     <Folder Name="/Server/">
-        <Project Path="Src/Server/ServiceStack.OrmLite.Sqlite.Core/ServiceStack.OrmLite.Sqlite.csproj" />
+        <Project Path="Src/Server/ServiceStack.OrmLite.Sqlite.Core/ServiceStack.OrmLite.Sqlite.Core.csproj" />
         <Project Path="Src/Server/ClinicManager.Server/ClinicManager.Server.csproj" DefaultStartup="true" />
         <Project Path="Src/Server/ClinicManager.ServiceModel/ClinicManager.ServiceModel.csproj" />
         <Project Path="Src/Server/ClinicManager.ServiceInterface/ClinicManager.ServiceInterface.csproj" />
