@@ -5,11 +5,11 @@ using ServiceStack.OrmLite.Sqlite.Converters;
 
 namespace ServiceStack.OrmLite.Sqlite;
 
-public class SqliteOrmLiteDialectProvider : SqliteOrmLiteDialectProviderBase
+public class CMSqliteOrmLiteDialectProvider : SqliteOrmLiteDialectProviderBase
 {
     public override DbKind Kind => DbKind.Sqlite;
 
-    public static SqliteOrmLiteDialectProvider Instance = new();
+    public static CMSqliteOrmLiteDialectProvider Instance = new();
 
     public SqliteOrmLiteDialectProvider()
     {
