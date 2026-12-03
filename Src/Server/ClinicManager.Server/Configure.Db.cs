@@ -15,7 +15,7 @@ public class ConfigureDb : IHostingStartup
         .ConfigureServices((context, services) => {
             services.AddSingleton<IDbConnectionFactory>(new OrmLiteConnectionFactory(
                 context.Configuration.GetConnectionString("DefaultConnection")
-                ?? ":memory:",
+                ?? "DataSource=ClinicManager.db;Cache=Shared;Password=Password12!",
                 SqliteDialect.Provider));
         })
         .ConfigureAppHost(appHost => {
