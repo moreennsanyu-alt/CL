@@ -4,6 +4,7 @@ using ServiceStack;
 using ServiceStack.Data;
 using ServiceStack.DataAnnotations;
 using ServiceStack.OrmLite;
+using ServiceStack.OrmLite.Sqlite; 
 
 [assembly: HostingStartup(typeof(ClinicManager.ConfigureDb))]
 
@@ -16,7 +17,7 @@ public class ConfigureDb : IHostingStartup
             services.AddSingleton<IDbConnectionFactory>(new OrmLiteConnectionFactory(
                 context.Configuration.GetConnectionString("DefaultConnection")
                 ?? "DataSource=ClinicManager.db;Cache=Shared;Password=Password12!",
-                SqliteDialect.Provider));
+                SqliteOrmLiteDialectProvider.Instance));
         })
         .ConfigureAppHost(appHost => {
             // Enable built-in Database Admin UI at /admin-ui/database
