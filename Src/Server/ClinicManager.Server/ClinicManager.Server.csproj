@@ -18,7 +18,6 @@
   <ItemGroup>
     <PackageReference Include="ServiceStack" />
     <PackageReference Include="ServiceStack.Extensions" />
-    <PackageReference Include="ServiceStack.OrmLite.Sqlite.Data" />
     <PackageReference Include="ServiceStack.Server" />
     <PackageReference Include="ServiceStack.OpenApi.Microsoft" />
     <PackageReference Include="ServiceStack.Jobs" />
@@ -26,6 +25,7 @@
   </ItemGroup>
 
   <ItemGroup>
+    <ProjectReference Include="..\ServiceStack.OrmLite.Sqlite.Data.Core\ServiceStack.OrmLite.Sqlite.Data.Core.csproj" />
     <ProjectReference Include="..\ClinicManager.ServiceInterface\ClinicManager.ServiceInterface.csproj" />
     <ProjectReference Include="..\ClinicManager.ServiceModel\ClinicManager.ServiceModel.csproj" />
   </ItemGroup>
