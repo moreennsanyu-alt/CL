@@ -25,7 +25,7 @@
   </ItemGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\ServiceStack.OrmLite.Sqlite.Data.Core\ServiceStack.OrmLite.Sqlite.Data.Core.csproj" />
+    <ProjectReference Include="..\ServiceStack.OrmLite.Sqlite.Core\ServiceStack.OrmLite.Sqlite.Core.csproj" />
     <ProjectReference Include="..\ClinicManager.ServiceInterface\ClinicManager.ServiceInterface.csproj" />
     <ProjectReference Include="..\ClinicManager.ServiceModel\ClinicManager.ServiceModel.csproj" />
   </ItemGroup>
