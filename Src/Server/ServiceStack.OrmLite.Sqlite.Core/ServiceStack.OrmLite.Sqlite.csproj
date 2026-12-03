@@ -1,1 +1,32 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFrameworks>net472;net6.0;net8.0;net10.0</TargetFrameworks>
+    <AssemblyName>ServiceStack.OrmLite.Sqlite.Core</AssemblyName>
+    <PackageId>ServiceStack.OrmLite.Sqlite.Data.Core</PackageId>
+    <RootNamespace>ServiceStack.OrmLite.Sqlite</RootNamespace>
+    <Title>OrmLite.Sqlite with Microsoft.Data.Sqlite.Core</Title>
+    <PackageDescription>
+      Version of OrmLite Sqlite that uses Microsoft.Data.Sqlite.Core
+    </PackageDescription>
+    <PackageTags>SQLite;OrmLite;RDBMS;SQL;POCO;Code-First;ORM;Schema-less;Blobs</PackageTags>
+    <DefineConstants>$(DefineConstants);ASYNC</DefineConstants>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(TargetFramework)' == 'net6.0' ">
+    <DefineConstants>$(DefineConstants);NETCORE;NET6_0</DefineConstants>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(TargetFramework)' == 'net8.0' ">
+    <DefineConstants>$(DefineConstants);NETCORE;NET6_0_OR_GREATER;NET8_0_OR_GREATER</DefineConstants>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(TargetFramework)' == 'net10.0' ">
+    <DefineConstants>$(DefineConstants);NETCORE;NET6_0_OR_GREATER;NET8_0_OR_GREATER;NET10_0_OR_GREATER</DefineConstants>
+  </PropertyGroup>
+
+  <ItemGroup>
+      <PackageReference Include="ServiceStack.Common" />
+      <PackageReference Include="ServiceStack.OrmLite" />
+    <PackageReference Include="Microsoft.Data.Sqlite.Core" />
+  </ItemGroup>
+
+</Project>
 
