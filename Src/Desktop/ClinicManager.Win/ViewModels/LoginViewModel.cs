@@ -1,7 +1,6 @@
 using ClinicManager.Win.Presentation.Mvvm;
 using Prism.Commands;
 using System.Threading.Tasks;
-using DevExpress.Mvvm;
 using System.Threading.Tasks;
 using CommunityToolkit.Mvvm.ComponentModel;
 using CommunityToolkit.Mvvm.Input;
