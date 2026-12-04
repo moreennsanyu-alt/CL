@@ -74,7 +74,10 @@ public partial class App : PrismApplication
         containerRegistry.RegisterSingleton<IIdentityService, IdentityService>();
         
         // Windows
-        containerRegistry.Register<LoginWindow>();
+        containerRegistry.Register<ILoginWindow,LoginWindow>();
+        containerRegistry.AddTransient<LoginViewModel>();
+
+
         containerRegistry.Register<ShellWindow>();
 
         // Region views (navigation names == type names, see ViewNames)
