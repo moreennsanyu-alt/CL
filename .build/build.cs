@@ -195,10 +195,7 @@ class Build : FalloutBuild
         .Executes(() =>
         {
             var testProjectNames = new[] { "ClinicManager.Win.Tests",
-                                           "Application.FunctionalTests",
-                                           "Domain.UnitTests",
-                                           "Application.UnitTests",
-                                           "Infrastructure.IntegrationTests",
+                                           "ClinicManager.Tests",
             };
 
             var unitTestProjects = testProjectNames.Select(x => Solution.GetAllProjects(x).First());

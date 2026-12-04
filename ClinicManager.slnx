@@ -20,17 +20,14 @@
   </Folder>
   
     <Folder Name="/Server/">
-        <Project Path="Src/Server/Application/Application.csproj" />
-        <Project Path="Src/Server/Domain/Domain.csproj" />
-        <Project Path="Src/Server/Infrastructure/Infrastructure.csproj" />
-        <Project Path="Src/Server/Web/Web.csproj" DefaultStartup="true" />
+        <Project Path="Src/Server/ServiceStack.OrmLite.Sqlite.Core/ServiceStack.OrmLite.Sqlite.Core.csproj" />
+        <Project Path="Src/Server/ClinicManager.Server/ClinicManager.Server.csproj" DefaultStartup="true" />
+        <Project Path="Src/Server/ClinicManager.ServiceModel/ClinicManager.ServiceModel.csproj" />
+        <Project Path="Src/Server/ClinicManager.ServiceInterface/ClinicManager.ServiceInterface.csproj" />
     </Folder>
     
   <Folder Name="/Server.Tests/">
-    <Project Path="Src/Server.Tests/Application.FunctionalTests/Application.FunctionalTests.csproj" />
-    <Project Path="Src/Server.Tests/Application.UnitTests/Application.UnitTests.csproj" />
-    <Project Path="Src/Server.Tests/Domain.UnitTests/Domain.UnitTests.csproj" />
-    <Project Path="Src/Server.Tests/Infrastructure.IntegrationTests/Infrastructure.IntegrationTests.csproj" />
+    <Project Path="Src/Server.Tests/ClinicManager.Tests/ClinicManager.Tests.csproj" />
   </Folder>
   
 

@@ -15,6 +15,10 @@
   </ItemGroup>
 
   <ItemGroup>
+    <ProjectReference Include="..\..\Server\ClinicManager.ServiceModel\ClinicManager.ServiceModel.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
     <!-- Microsoft.Extensions / BCL -->
     <PackageReference Include="Microsoft.Extensions.Caching.Memory" />
     <PackageReference Include="Microsoft.Extensions.Configuration" />
@@ -85,8 +89,6 @@
     <PackageReference Include="Humanizer.Core" />
     <PackageReference Include="Utf8StringInterpolation" />
     <PackageReference Include="Newtonsoft.Json" />
-    <!-- Build-time OpenAPI client generation; version is overridden here to keep the tool private to this project. -->
-    <PackageReference Include="NSwag.MSBuild" PrivateAssets="all" />
   </ItemGroup>
 
   <ItemGroup>
@@ -129,14 +131,4 @@
     <PackageReference Include="MailKit" />
     <PackageReference Include="MimeKit" />
   </ItemGroup>
-
-  <!-- The generated source is included in the same build that creates it. -->
-  <ItemGroup>
-    <Compile Remove="Net/Http/CMClient.cs" />
-    <Compile Include="Net/Http/CMClient.cs" />
-  </ItemGroup>
-
-  <Target Name="GenerateCMClient" BeforeTargets="CoreCompile" Condition="'$(DesignTimeBuild)' != 'true'">
-    <Exec Command="$(NSwagExe_Net80) run nswag.json" WorkingDirectory="$(MSBuildProjectDirectory)" />
-  </Target>
 </Project>

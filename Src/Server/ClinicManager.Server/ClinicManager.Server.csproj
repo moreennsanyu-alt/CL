@@ -1,0 +1,33 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net11.0</TargetFramework>
+    <PublishProfile>DefaultContainer</PublishProfile>
+    <InterceptorsNamespaces>$(InterceptorsNamespaces);Microsoft.AspNetCore.OpenApi.Generated</InterceptorsNamespaces>
+    </PropertyGroup>
+
+    <ItemGroup>
+        <ContainerLabel Include="service" Value="clinic-manager-api" />
+    </ItemGroup>
+
+  <ItemGroup>
+    <Using Include="ClinicManager" />
+    <Using Include="ServiceStack" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="ServiceStack" />
+    <PackageReference Include="ServiceStack.Extensions" />
+    <PackageReference Include="ServiceStack.Server" />
+    <PackageReference Include="ServiceStack.OpenApi.Microsoft" />
+    <PackageReference Include="ServiceStack.Jobs" />
+    <PackageReference Include="Scalar.AspNetCore" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\ServiceStack.OrmLite.Sqlite.Core\ServiceStack.OrmLite.Sqlite.Core.csproj" />
+    <ProjectReference Include="..\ClinicManager.ServiceInterface\ClinicManager.ServiceInterface.csproj" />
+    <ProjectReference Include="..\ClinicManager.ServiceModel\ClinicManager.ServiceModel.csproj" />
+  </ItemGroup>
+
+</Project>
