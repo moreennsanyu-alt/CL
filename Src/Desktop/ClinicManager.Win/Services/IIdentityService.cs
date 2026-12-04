@@ -16,7 +16,7 @@ public enum LoginResult
     UnknownError
 }
 
-public interface IAuthService
+public interface IIdentityService
 {
     Task<(LoginResult Result,string Message)> LoginAsync(string username, string password, CancellationToken cancellationToken = default);
 }
