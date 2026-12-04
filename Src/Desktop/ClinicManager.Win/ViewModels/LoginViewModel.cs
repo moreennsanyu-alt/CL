@@ -10,40 +10,41 @@ using ThisAssembly.Constants;
 
 namespace ClinicManager.Win.ViewModels;
 
-public partial class LoginViewModel(Func<string, string, Task<string>> loginFunction) 
+public partial class LoginViewModel(IIdentityService identityService) 
 : ViewModelBase
 {
     [ObservableProperty]
     [NotifyDataErrorInfo]
     [Required(ErrorMessage = "Username is required.")]
+    [NotifyCanExecuteChangedFor(nameof(LoginCommand))]
     string username = "Admin";
     
     [ObservableProperty]
     [NotifyDataErrorInfo]
     [Required(ErrorMessage = "Password is required.")]
+    [NotifyCanExecuteChangedFor(nameof(LoginCommand))]
     string password = "123";
     
     [ObservableProperty]
-    string errorMessage;
-    
-    public bool IsAuthSuccess { get; set; }
-    
-    Func<string, string, Task<string>> LoginFunction = loginFunction;
+    string statusMessage;
 
-    ICurrentWindowService CurrentWindowService => ServiceContainer.GetService<ICurrentWindowService>();
-
+    [ObservableProperty]
+    [NotifyCanExecuteChangedFor(nameof(LoginCommand))]
+    private bool _isBusy;
+    
+    
     [RelayCommand]
     async Task Login() {
-        ErrorMessage = await LoginFunction(Username, Password);
-        if (!string.IsNullOrEmpty(ErrorMessage))
-            return;
-        IsAuthSuccess = true;
-        CurrentWindowService.Close();
+        IsBusy = true;
+        StatusMessage = string.Empty;
+        var loginResult = await identityService.LoginAsync();
+        StatusMessage = GetStatusMessage(loginResult);
+        IsBusy = false;
     }
     
-    bool CanLogin() => !string.IsNullOrEmpty(Username) && !string.IsNullOrEmpty(Password);
-
-    private string GetStatusMessage(LoginResult loginResult)
+   bool CanLogin() => !IsBusy && !HasErrors;
+   
+   private string GetStatusMessage(LoginResult loginResult)
 {
     switch (loginResult)
     {
