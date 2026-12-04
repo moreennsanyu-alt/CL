@@ -14,6 +14,21 @@
     </None>
   </ItemGroup>
 
+<ItemGroup>
+  <Constant Include="LoginMessages.Success" Value="Login completed successfully" Comment="LoginResult.Success" />
+  <Constant Include="LoginMessages.InvalidCredentials" Value="Username or password is incorrect" Comment="LoginResult.InvalidCredentials" />
+  <Constant Include="LoginMessages.UserNotFound" Value="No account exists for the given user" Comment="LoginResult.UserNotFound" />
+  <Constant Include="LoginMessages.AccountLocked" Value="Account is temporarily locked" Comment="LoginResult.AccountLocked" />
+  <Constant Include="LoginMessages.AccountDisabled" Value="Account has been disabled by an administrator" Comment="LoginResult.AccountDisabled" />
+  <Constant Include="LoginMessages.EmailNotVerified" Value="Email address must be verified before logging in" Comment="LoginResult.EmailNotVerified" />
+  <Constant Include="LoginMessages.PasswordExpired" Value="Password has expired and must be changed" Comment="LoginResult.PasswordExpired" />
+  <Constant Include="LoginMessages.TwoFactorRequired" Value="A second authentication factor is required" Comment="LoginResult.TwoFactorRequired" />
+  <Constant Include="LoginMessages.TooManyAttempts" Value="Too many failed attempts; try again later" Comment="LoginResult.TooManyAttempts" />
+  <Constant Include="LoginMessages.NetworkError" Value="A network problem prevented the login request" Comment="LoginResult.NetworkError" />
+  <Constant Include="LoginMessages.ServiceUnavailable" Value="Authentication service is currently unavailable" Comment="LoginResult.ServiceUnavailable" />
+  <Constant Include="LoginMessages.UnknownError" Value="An unexpected error occurred" Comment="LoginResult.UnknownError" />
+</ItemGroup>
+
   <ItemGroup>
     <ProjectReference Include="..\..\Server\ClinicManager.ServiceModel\ClinicManager.ServiceModel.csproj" />
   </ItemGroup>
