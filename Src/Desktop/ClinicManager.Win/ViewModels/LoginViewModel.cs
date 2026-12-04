@@ -6,6 +6,7 @@ using System.Threading.Tasks;
 using CommunityToolkit.Mvvm.ComponentModel;
 using CommunityToolkit.Mvvm.Input;
 using System.ComponentModel.DataAnnotations;
+using ThisAssembly.Constants;
 
 namespace ClinicManager.Win.ViewModels;
 
@@ -41,5 +42,38 @@ public partial class LoginViewModel(Func<string, string, Task<string>> loginFunc
     }
     
     bool CanLogin() => !string.IsNullOrEmpty(Username) && !string.IsNullOrEmpty(Password);
+
+    private string GetStatusMessage(LoginResult loginResult)
+{
+    switch (loginResult)
+    {
+        case LoginResult.Success:
+            return LoginMessages.Success;
+        case LoginResult.InvalidCredentials:
+            return LoginMessages.InvalidCredentials;
+        case LoginResult.UserNotFound:
+            return LoginMessages.UserNotFound;
+        case LoginResult.AccountLocked:
+            return LoginMessages.AccountLocked;
+        case LoginResult.AccountDisabled:
+            return LoginMessages.AccountDisabled;
+        case LoginResult.EmailNotVerified:
+            return LoginMessages.EmailNotVerified;
+        case LoginResult.PasswordExpired:
+            return LoginMessages.PasswordExpired;
+        case LoginResult.TwoFactorRequired:
+            return LoginMessages.TwoFactorRequired;
+        case LoginResult.TooManyAttempts:
+            return LoginMessages.TooManyAttempts;
+        case LoginResult.NetworkError:
+            return LoginMessages.NetworkError;
+        case LoginResult.ServiceUnavailable:
+            return LoginMessages.ServiceUnavailable;
+        case LoginResult.UnknownError:
+            return LoginMessages.UnknownError;
+        default:
+            return string.Empty;
+    }
+}
 }
 
