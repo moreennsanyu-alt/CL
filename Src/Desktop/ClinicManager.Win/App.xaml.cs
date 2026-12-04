@@ -71,7 +71,7 @@ public partial class App : PrismApplication
     protected override void RegisterTypes(IContainerRegistry containerRegistry)
     {
         containerRegistry.RegisterSingleton<ILocalStorageService, LocalStorageService>();
-        containerRegistry.RegisterSingleton<IAuthService, AuthService>();
+        containerRegistry.RegisterSingleton<IIdentityService, IdentityService>();
         
         // Windows
         containerRegistry.Register<LoginWindow>();
