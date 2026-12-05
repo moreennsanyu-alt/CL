@@ -20,6 +20,10 @@ namespace ClinicManager.Win;
 
 public partial class App : PrismApplication
 {
+    private LoginWindow _loginWindow;
+
+    private bool _isInitialized;
+    
     static App()
     {
         ProfileOptimization.SetProfileRoot(AppContext.BaseDirectory);
@@ -88,34 +92,79 @@ public partial class App : PrismApplication
 
     protected override Window CreateShell() => Container.Resolve<ShellWindow>();
 
-    protected override void OnInitialized()
+    protected override async void OnInitialized()
     {
-         ShowLoginWindow();
-    }
-    void ShowLoginWindow()
-    {
-        LoginViewModel loginViewModel = new LoginViewModel(LoginAction);
-        LoginWindow loginWindow = new LoginWindow() { DataContext = loginViewModel };
-        loginWindow.ShowDialog();
-        if (!loginViewModel.IsAuthSuccess) {
-            Shutdown();
-        }
-    }
 
-    async Task<string> LoginAction(string login, string password)
-    {
-        var authService = Container.Resolve<IAuthService>();
-    
-        var authResult = await authService.LoginAsync(login, password);
-
-        if (authResult.Result == LoginResult.Success)
+        var userLogged = await TryUserLogin();
+        if (!userLogged)
         {
-            MainWindow?.Show();
-            return string.Empty; // Successful login
+            return;
         }
 
-        return authResult.Message; // Failed login
-     }
+        base.OnInitialized();
+        
+        await Task.CompletedTask;
+    }
+    
+    private async Task<bool> TryUserLogin()
+    {
+        var userDataService = Container.Resolve<IUserDataService>();
+        userDataService.Initialize();
+
+        var identityService = Container.Resolve<IIdentityService>();
+        if (!_isInitialized)
+        {
+            var config = Container.Resolve<AppConfig>();
+            identityService.InitializeWithAadAndPersonalMsAccounts(config.IdentityClientId, "http://localhost");
+        }
+
+        identityService.LoggedIn += OnLoggedIn;
+        identityService.LoggedOut += OnLoggedOut;
+
+        var silentLoginSuccess = await identityService.AcquireTokenSilentAsync();
+        if (!silentLoginSuccess || !identityService.IsAuthorized())
+        {
+            var loginWindow = Application.Current.Windows.OfType<LogInWindow>().FirstOrDefault();
+            if (loginWindow != null)
+            {
+                loginWindow.Activate();
+                loginWindow.WindowState = WindowState.Normal;
+            }
+            else
+            {
+                ShowLogInWindow();
+                _isInitialized = true;
+            }
+
+            return false;
+        }
+
+        return true;
+    }
+
+    private void OnLoggedIn(object sender, EventArgs e)
+    {
+        if (!(Application.Current.MainWindow is ShellWindow))
+        {
+            Application.Current.MainWindow = CreateShell();
+            RegionManager.UpdateRegions();
+        }
+
+        Application.Current.MainWindow.Show();
+        _logInWindow.Close();
+    }
+
+    private void OnLoggedOut(object sender, EventArgs e)
+    {
+        ShowLogInWindow();
+        Application.Current.MainWindow.Close();
+    }
+
+    private void ShowLogInWindow()
+    {
+        _logInWindow = Container.Resolve<LogInWindow>();
+        _logInWindow.Show();
+    }
     
  protected override Rules CreateContainerRules()
     {
